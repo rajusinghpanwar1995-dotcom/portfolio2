@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om Banna Travels | Bus Booking</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <div class="brand-title">
+          <img
+            class="brand-logo"
+            src="file:///C:/Users/hp/.cursor/projects/c-Users-hp-Desktop-New-folder-test-1/assets/c__Users_hp_AppData_Roaming_Cursor_User_workspaceStorage_6e36b57db40bd07409e19534309ea9a9_images_om-banna-temple-rajasthan-bullet-baba_1593496404-a9983345-757c-48db-8de3-77a78db98211.png"
+            alt="Om Banna bike temple photo"
+          />
+          <h2>Om Banna Travels</h2>
+        </div>
+        <a href="#booking">Book Now</a>
+      </nav>
+      <div class="hero-content">
+        <h1>Travel Smart with Easy Bus Booking</h1>
+        <p>
+          Hi, I am <strong>Raju Singh</strong>, an <strong>AI Trainee</strong>.
+          Welcome to my simple travel bus booking website.
+        </p>
+        <div class="hero-badges">
+          <span>Live Tracking</span>
+          <span>Smart AC Coaches</span>
+          <span>Luxury Comfort</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="gallery">
+        <h2>Smart Luxury Buses</h2>
+        <div class="gallery-grid">
+          <figure class="photo-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80"
+              alt="Modern luxury bus on highway"
+            />
+            <figcaption>Premium Safety and Smooth Ride</figcaption>
+          </figure>
+          <figure class="photo-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=1200&q=80"
+              alt="Luxury travel coach at sunset"
+            />
+            <figcaption>Night Travel with AC Sleeper Comfort</figcaption>
+          </figure>
+          <figure class="photo-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1200&q=80"
+              alt="Smart bus ready for passengers"
+            />
+            <figcaption>Smart Booking, Fast Boarding</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="routes">
+        <h2>Popular Routes</h2>
+        <div class="route-grid">
+          <article class="route-card reveal">
+            <h3>Delhi to Jaipur</h3>
+            <p>Departure: 07:30 AM</p>
+            <p>Fare: Rs 499</p>
+          </article>
+          <article class="route-card reveal">
+            <h3>Mumbai to Pune</h3>
+            <p>Departure: 09:00 AM</p>
+            <p>Fare: Rs 399</p>
+          </article>
+          <article class="route-card reveal">
+            <h3>Lucknow to Varanasi</h3>
+            <p>Departure: 06:45 AM</p>
+            <p>Fare: Rs 450</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="route-plan reveal" id="routePlan">
+        <h2>Live Route Plan: Jodhpur to Nashik</h2>
+        <p>
+          Passengers can easily check where the bus has reached and which stop is
+          next.
+        </p>
+
+        <div class="route-controls">
+          <label for="currentStop">Bus Current Stop</label>
+          <select id="currentStop">
+            <option value="Jodhpur">Jodhpur (Start)</option>
+            <option value="Pali">Pali</option>
+            <option value="Sirohi">Sirohi</option>
+            <option value="Palanpur">Palanpur</option>
+            <option value="Ahmedabad">Ahmedabad</option>
+            <option value="Vadodara">Vadodara</option>
+            <option value="Surat">Surat</option>
+            <option value="Dhule">Dhule</option>
+            <option value="Malegaon">Malegaon</option>
+            <option value="Nashik">Nashik (Destination)</option>
+          </select>
+        </div>
+
+        <ul class="timeline" id="timeline">
+          <li class="timeline-stop" data-stop="Jodhpur">Jodhpur</li>
+          <li class="timeline-stop" data-stop="Pali">Pali</li>
+          <li class="timeline-stop" data-stop="Sirohi">Sirohi</li>
+          <li class="timeline-stop" data-stop="Palanpur">Palanpur</li>
+          <li class="timeline-stop" data-stop="Ahmedabad">Ahmedabad</li>
+          <li class="timeline-stop" data-stop="Vadodara">Vadodara</li>
+          <li class="timeline-stop" data-stop="Surat">Surat</li>
+          <li class="timeline-stop" data-stop="Dhule">Dhule</li>
+          <li class="timeline-stop" data-stop="Malegaon">Malegaon</li>
+          <li class="timeline-stop" data-stop="Nashik">Nashik</li>
+        </ul>
+
+        <div id="routeStatus" class="route-status" aria-live="polite"></div>
+      </section>
+
+      <section class="food-hotels">
+        <h2>Top 5 Route Hotels (Jodhpur to Nashik)</h2>
+        <p>Best meal stops for breakfast, lunch, and dinner with average rates.</p>
+        <div class="hotel-grid">
+          <article class="hotel-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80"
+              alt="Hotel near Pali for breakfast"
+            />
+            <div class="hotel-content">
+              <h3>Highway Spice Point - Pali</h3>
+              <span class="meal-tag breakfast">Breakfast</span>
+              <p>Items: Poha, Aloo Paratha, Tea, Sandwich</p>
+              <p>Avg Rate: Rs 120 - Rs 280</p>
+            </div>
+          </article>
+
+          <article class="hotel-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80"
+              alt="Family restaurant near Palanpur"
+            />
+            <div class="hotel-content">
+              <h3>Rajwadi Family Dhaba - Palanpur</h3>
+              <span class="meal-tag lunch">Lunch</span>
+              <p>Items: Rajasthani Thali, Dal Bati, Paneer Masala, Roti</p>
+              <p>Avg Rate: Rs 220 - Rs 420</p>
+            </div>
+          </article>
+
+          <article class="hotel-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+              alt="Premium dinner restaurant in Ahmedabad"
+            />
+            <div class="hotel-content">
+              <h3>Urban Tadka Lounge - Ahmedabad</h3>
+              <span class="meal-tag dinner">Dinner</span>
+              <p>Items: Veg Biryani, Butter Naan, Kofta Curry, Soup</p>
+              <p>Avg Rate: Rs 300 - Rs 650</p>
+            </div>
+          </article>
+
+          <article class="hotel-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1200&q=80"
+              alt="Lunch stop restaurant in Surat"
+            />
+            <div class="hotel-content">
+              <h3>Surat Food Court - Surat</h3>
+              <span class="meal-tag lunch">Lunch</span>
+              <p>Items: Gujarati Thali, Khichdi Kadhi, Jeera Rice, Curd</p>
+              <p>Avg Rate: Rs 180 - Rs 360</p>
+            </div>
+          </article>
+
+          <article class="hotel-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1200&q=80"
+              alt="Dinner stop hotel near Nashik"
+            />
+            <div class="hotel-content">
+              <h3>Nashik Grand Bhoj - Nashik</h3>
+              <span class="meal-tag dinner">Dinner</span>
+              <p>Items: Maharashtrian Thali, Pulao, Misal, Sweet Dish</p>
+              <p>Avg Rate: Rs 250 - Rs 500</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="rate-plan reveal" id="ratePlan">
+        <h2>Travel Rate Plan (Rs 2 per km)</h2>
+        <p>Jodhpur to Nashik station-wise distance and fare details.</p>
+
+        <div class="table-wrap">
+          <table class="rate-table">
+            <thead>
+              <tr>
+                <th>From</th>
+                <th>To</th>
+                <th>Distance (km)</th>
+                <th>Segment Fare (Rs)</th>
+                <th>Cumulative Fare (Rs)</th>
+              </tr>
+            </thead>
+            <tbody id="rateTableBody"></tbody>
+          </table>
+        </div>
+
+        <div id="totalRateSummary" class="rate-summary"></div>
+      </section>
+
+      <section id="booking" class="booking">
+        <h2>Book Your Ticket</h2>
+        <form id="bookingForm" class="booking-form">
+          <input id="name" type="text" placeholder="Your Name" required />
+          <input id="fromCity" type="text" placeholder="From City" required />
+          <input id="toCity" type="text" placeholder="To City" required />
+          <input id="travelDate" type="date" required />
+          <input
+            id="seats"
+            type="number"
+            min="1"
+            max="8"
+            placeholder="Number of Seats"
+            required
+          />
+          <select id="busType" required>
+            <option value="">Select Bus Type</option>
+            <option value="Normal">Normal</option>
+            <option value="AC Sleeper">AC Sleeper</option>
+            <option value="Luxury">Luxury</option>
+          </select>
+          <button id="bookBtn" type="submit">Confirm Booking</button>
+        </form>
+
+        <div id="result" class="result" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made by Raju Singh | AI Trainee</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
